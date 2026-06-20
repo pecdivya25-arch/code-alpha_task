@@ -1,0 +1,4 @@
+Stock Name: AAPL
+Quantity: 5
+Share Price: 180
+Total Value: 900
